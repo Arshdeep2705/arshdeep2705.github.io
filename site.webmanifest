@@ -1,13 +1,13 @@
 {
-  "name": "Feelable Community Care",
-  "short_name": "Feelable",
-  "description": "Registered NDIS provider supporting adults across Melbourne. Care you can feel.",
+  "name": "Recovery Assistance",
+  "short_name": "Recovery Assistance",
+  "description": "Registered NDIS provider supporting adults across Melbourne..",
   "lang": "en-AU",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
-  "theme_color": "#FAF6EF",
-  "background_color": "#FAF6EF",
+  "theme_color": "#F6FAFF",
+  "background_color": "#F6FAFF",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
